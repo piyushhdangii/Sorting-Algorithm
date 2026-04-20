@@ -2,7 +2,7 @@
 
 A beautiful, interactive, and high-performance sorting algorithm visualizer built with **React.js** and **Firebase**.
 
-![Sorting Visualizer](https://via.placeholder.com/800x450?text=Sorting+Algorithm+Visualizer)
+![Sorting Visualizer](https://sortingalgo-visualizer.vercel.app)
 
 ## 🚀 Features
 
@@ -37,7 +37,7 @@ A beautiful, interactive, and high-performance sorting algorithm visualizer buil
 
 1.  **Clone the repository**:
     ```bash
-    git clone [your-repo-link]
+    git clone [https://github.com/piyushhdangii/Sorting-Algorithm.git]
     cd "Sorting Visualizer"
     ```
 
