@@ -361,6 +361,43 @@
   background: rgba(255, 255, 255, 0.1);
 }
 
+/* Light Mode Styles */
+.light .btn-secondary {
+  background: rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 0, 0, 0.15);
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.light .btn-secondary:hover:not(:disabled) {
+  background: rgba(0, 0, 0, 0.14);
+  border-color: rgba(0, 0, 0, 0.25);
+}
+
+.light .input-error {
+  color: #dc2626;
+}
+
+.light .custom-input::placeholder {
+  color: rgba(0, 0, 0, 0.3);
+}
+
+.light .stat-value {
+  color: #1a1a2e;
+}
+
+.light .stat-label {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.light .stats-bar {
+  background: rgba(0, 0, 0, 0.03);
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+.light .stat-divider {
+  background: rgba(0, 0, 0, 0.1);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .control-panel {
